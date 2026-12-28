@@ -1,0 +1,15 @@
+{
+  "name": "@workspace/scripts",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "check:journey-narration": "tsx ./tools/check-journey-narration.ts",
+    "check:journey-narration-audio": "tsx ./tools/check-journey-narration-audio.ts",
+    "typecheck": "tsc -p tsconfig.json --noEmit && pnpm run check:journey-narration"
+  },
+  "devDependencies": {
+    "@types/node": "catalog:",
+    "tsx": "catalog:"
+  }
+}
